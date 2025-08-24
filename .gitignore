@@ -1,0 +1,27 @@
+---
+
+## 📄 `.gitignore`
+
+```gitignore
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs
+saved_model_mnist_cnn/
+*.tflite
+*.keras
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
