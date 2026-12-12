@@ -28,4 +28,4 @@ python train.py
 - `saved_model_mnist_cnn/` — TensorFlow SavedModel directory
 - `mnist_cnn.keras` — Single-file Keras model
 - `mnist_cnn.tflite` — TFLite float model
-- `mnist_cnn_int8.tflite` — TFLite quantized (INT8) model
+- `mnist_cnn_int8.tflite` — TFLite model with INT8 weights (dynamic-range quantization)

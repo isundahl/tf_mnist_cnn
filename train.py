@@ -35,6 +35,9 @@ def main():
     print(classification_report(y_test, y_pred))
     print('Confusion matrix:\n', confusion_matrix(y_test, y_pred))
 
+    model.save("mnist_cnn.keras")  # single-file Keras model
+    print("Saved mnist_cnn.keras")
+
     save_dir = "saved_model_mnist_cnn"
     model.export(save_dir)  # for TensorFlow SavedModel format
     print("Saved Keras model to:", save_dir)
